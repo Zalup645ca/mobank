@@ -1,0 +1,8 @@
+
+{
+  "name": "MoBank - Moldovan Digital Bank",
+  "description": "A premium, futuristic Moldovan digital bank featuring MDL banking and a cryptocurrency exchange with neon purple aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
